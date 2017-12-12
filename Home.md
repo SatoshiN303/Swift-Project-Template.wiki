@@ -2,4 +2,4 @@
 GitHub Flow 
 
 * メインブランチ →　`develop`
-* 各issues で featureブランチを切って開発 →　`feature/●●_hogehoge` ※●●はissuesNumber 
+* 各issues で `feature` or `fix` ブランチを切って開発 →　`feature/●●_hogehoge` ※●●はissuesNumber 
